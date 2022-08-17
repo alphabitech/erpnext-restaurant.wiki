@@ -15,3 +15,5 @@ Easy handling of restaurant objects, extendable area, the screen adapts through 
 
 ### Multiple Process Manage
 ![image](https://user-images.githubusercontent.com/87505840/185022450-06935e06-a029-4cb5-8ef1-74839cc3320f.png)
+
+![image](https://user-images.githubusercontent.com/87505840/185022670-a33d5378-bbd3-4307-9687-83c1de380db3.png)
