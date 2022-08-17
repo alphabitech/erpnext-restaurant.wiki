@@ -7,12 +7,17 @@ Easy handling of restaurant objects, extendable area, the screen adapts through 
 ### Update Room
 ![image](https://user-images.githubusercontent.com/87505840/185019455-90648fe2-ffd3-4812-9adb-720c61294b9e.png)
 
+***
 ### Update Table
 ![image](https://user-images.githubusercontent.com/87505840/185019596-727fda02-f6ea-4192-adfd-fa961c2a8660.png)
 
+
+***
 ### Update Production Center
 ![image](https://user-images.githubusercontent.com/87505840/185020121-7ac7c6cb-4e6b-4303-936c-8ca178aefaad.png)
 
+
+***
 ### Multiple Process Manage
 ![image](https://user-images.githubusercontent.com/87505840/185022450-06935e06-a029-4cb5-8ef1-74839cc3320f.png)
 
