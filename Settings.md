@@ -2,7 +2,7 @@
 
 ![image](https://user-images.githubusercontent.com/87505840/185009278-355fe436-2713-455e-99af-a3e34132f6ed.png)
 
-## In this section you can set the configuration data for the restaurant module, data such as:
+### In this section you can set the configuration data for the restaurant module, data such as:
 Restrictions:
 1. Restrict tables by Owner: The table is enabled only for the user who has loaded orders,
 2. Restrict orders by Owner: Restrict orders so that they can only be modified by the owner user,
