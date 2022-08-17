@@ -12,7 +12,3 @@ Order Manage
 
 Process Manage
 ![image](https://user-images.githubusercontent.com/87505840/185012453-619560b7-3794-4ad0-bdad-5bbadd54b1a4.png)
-
-https://user-images.githubusercontent.com/87505840/185029977-c92611b6-2d99-44c0-bd5b-a00a4dae4339.mp4
-
-
