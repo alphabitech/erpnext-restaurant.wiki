@@ -1,3 +1,3 @@
 ##Settings
 
-![image](https://user-images.githubusercontent.com/87505840/185008836-8d455f58-3063-45e5-a303-4130513da34b.png)
+![image](https://user-images.githubusercontent.com/87505840/185009278-355fe436-2713-455e-99af-a3e34132f6ed.png)
