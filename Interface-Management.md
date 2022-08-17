@@ -11,4 +11,4 @@ Easy handling of restaurant objects, extendable area, the screen adapts through 
 ![image](https://user-images.githubusercontent.com/87505840/185019596-727fda02-f6ea-4192-adfd-fa961c2a8660.png)
 
 ###Update Production Center
-![image](https://user-images.githubusercontent.com/87505840/185019768-e7642e9f-5fd3-41e7-bf7d-2b38051e4cc4.png)
+![image](https://user-images.githubusercontent.com/87505840/185020121-7ac7c6cb-4e6b-4303-936c-8ca178aefaad.png)
